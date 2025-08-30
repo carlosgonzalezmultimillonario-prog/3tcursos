@@ -7,11 +7,10 @@ export default function Hero() {
         {/* Texto principal */}
         <div>
           <h1 className="text-4xl md:text-5xl font-extrabold leading-tight">
-            Capacita a tu equipo en Azure, Data y Ciberseguridad
+            Impulsa tu carrera en tecnología
           </h1>
-          <p className="mt-3 text-white/85 max-w-xl">
-            Programas prácticos para empresas: cohortes en vivo, licencias por
-            volumen, SSO e informes para RR.HH.
+          <p className="mt-3 text-white/85 max-w-xl text-lg">
+            Formación especializada en Cloud, Data y Ciberseguridad. Aprende con expertos y destaca en el mundo digital.
           </p>
 
           {/* CTAs */}

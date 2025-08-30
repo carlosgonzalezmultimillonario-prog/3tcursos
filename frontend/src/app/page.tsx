@@ -1,6 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import WhyChooseUs from "@/components/WhyChooseUs";
+import Features from "@/components/Features";
+import Testimonials from "@/components/Testimonials";
 
 export default function Home() {
   return (
@@ -14,10 +16,10 @@ export default function Home() {
           <div className="grid md:grid-cols-2 gap-8 items-center">
             <div>
               <h1 className="text-4xl md:text-5xl font-bold mb-6">
-                Capacitación corporativa en tecnologías de la información
+              Aprende las tecnologías que transforman el presente y preparan para el futuro.
               </h1>
               <p className="text-xl text-white/80 mb-8">
-                Impulsa el desarrollo de tu equipo con cursos especializados en Azure, Data y Ciberseguridad
+              Cursos de TI para empresas y profesionales que quieren liderar el cambio digital.
               </p>
               <div className="flex flex-wrap gap-4">
                 <Link
@@ -49,6 +51,8 @@ export default function Home() {
       </section>
 
       <WhyChooseUs />
+      <Features />
+      <Testimonials />
     </main>
   );
 }

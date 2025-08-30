@@ -64,8 +64,8 @@ export default function WhyChooseUs() {
 
   const metrics = [
     { value: "+500", label: "profesionales capacitados" },
-    { value: "+15", label: "empresas confían en nosotros" },
-    { value: "90%", label: "tasa de aprobación" },
+    { value: "+20", label: "empresas confían en nosotros" },
+    { value: "98%", label: "tasa de aprobación" },
   ];
 
   return (

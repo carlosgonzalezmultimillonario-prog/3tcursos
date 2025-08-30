@@ -3,6 +3,7 @@ import Link from "next/link";
 export default function Footer() {
   return (
     <footer className="bg-[#1E3A8A] text-white">
+      <div className="w-full border-t border-white/10" />
       <div className="mx-auto max-w-7xl px-4 py-12">
         <div className="grid md:grid-cols-4 gap-12">
           {/* Marca */}
@@ -24,7 +25,7 @@ export default function Footer() {
                   />
                 </svg>
               </div>
-              <span className="font-semibold text-lg">3T Cursos de TI</span>
+              <span className="font-semibold text-lg">3T Cursos</span>
             </div>
             <p className="text-sm text-white/80">
               Capacitación corporativa en tecnologías de la información.
